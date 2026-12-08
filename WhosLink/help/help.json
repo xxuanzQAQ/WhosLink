@@ -1,0 +1,48 @@
+{
+  "验车": {
+    "desc": "whatslink.info 验车：磁力 / ed2k / 视频直链",
+    "data": [
+      {
+        "name": "验车",
+        "desc": "验车报告：类型、大小、条目数、截图墙、判定（真车/合集车/空车）",
+        "eg": "验车 magnet:?xt=urn:btih:xxxx",
+        "highlight": 6,
+        "need_ck": false,
+        "need_sk": false,
+        "need_admin": false
+      },
+      {
+        "name": "whos帮助",
+        "desc": "命令表",
+        "eg": "whos帮助",
+        "highlight": 6,
+        "need_ck": false,
+        "need_sk": false,
+        "need_admin": false
+      }
+    ]
+  },
+  "识图": {
+    "desc": "whos.tv 图片搜片：截图 → 候选番号",
+    "data": [
+      {
+        "name": "搜片",
+        "desc": "发一张截图（或引用图片发命令），whos.tv 识别相似画面并返回候选番号、标题和匹配度",
+        "eg": "搜片 <图片>",
+        "highlight": 6,
+        "need_ck": false,
+        "need_sk": false,
+        "need_admin": false
+      },
+      {
+        "name": "以图搜片",
+        "desc": "「搜片」的别名，效果相同",
+        "eg": "以图搜片 <图片>",
+        "highlight": 6,
+        "need_ck": false,
+        "need_sk": false,
+        "need_admin": false
+      }
+    ]
+  }
+}

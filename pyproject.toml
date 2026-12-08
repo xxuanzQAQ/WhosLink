@@ -1,0 +1,14 @@
+[project]
+name = "WhosLink"
+version = "0.1.0"
+description = "GsCore plugin: whos.tv 图片搜片 + whatslink.info 验车"
+authors = [
+    { name = "XiaoAn", email = "" },
+]
+dependencies = ["httpx", "Pillow", "beautifulsoup4", "DrissionPage>=4.1.0"]
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pdm]
+distribution = false
